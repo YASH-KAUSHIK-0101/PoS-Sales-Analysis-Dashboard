@@ -1,0 +1,102 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "5104a656e3cc4d48a6f9",
+  "position": {
+    "x": 20,
+    "y": 155,
+    "z": 4,
+    "height": 550,
+    "width": 460,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Sales"
+                    }
+                  },
+                  "Property": "Pricing Variances"
+                }
+              },
+              "queryRef": "Sales.Pricing Variances",
+              "nativeQueryRef": "Pricing Variances"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Sales"
+                    }
+                  },
+                  "Property": "Missing Margins"
+                }
+              },
+              "queryRef": "Sales.Missing Margins",
+              "nativeQueryRef": "Missing Margins"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Sales"
+                    }
+                  },
+                  "Property": "Possible Duplicates"
+                }
+              },
+              "queryRef": "Sales.Possible Duplicates",
+              "nativeQueryRef": "Possible Duplicates"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Sales"
+                    }
+                  },
+                  "Property": "Delayed Shipments"
+                }
+              },
+              "queryRef": "Sales.Delayed Shipments",
+              "nativeQueryRef": "Delayed Shipments"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Exception lines by type'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
